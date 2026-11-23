@@ -271,6 +271,7 @@ function Homepage() {
 
             </CenterContainer>
             <div style={{ textAlign: "center", padding: "15px 15px 0", color: "#fff" }}>next show Monday Nov 23 at Harvard and Stone</div>
+            <div style={{ textAlign: "center", padding: "5px 15px 0" }}><a style={{ color: "#fff" }} href="https://shop.sunspoiler.com" target="_blank" rel="noreferrer">shop merch</a></div>
             <CTA>LISTEN</CTA>
 
             <MusicPlatformList musicPlatforms={musicPlatforms} featuredIndex={0} simple></MusicPlatformList>
@@ -303,6 +304,7 @@ function Homepage() {
 
       <BlockWrapper>
         {windowWidth > 768 && <div style={{ textAlign: "center", padding: "15px 15px 0", color: "#fff" }}>next show Monday Nov 23 at Harvard and Stone</div>}
+        {windowWidth > 768 && <div style={{ textAlign: "center", padding: "5px 15px 0" }}><a style={{ color: "#fff" }} href="https://shop.sunspoiler.com" target="_blank" rel="noreferrer">shop merch</a></div>}
         {windowWidth > 768 ?
         <>
       <CTA>LISTEN</CTA>
@@ -374,24 +376,8 @@ function Homepage() {
           </>
 
           : <>
-            <BlockWrapper style={{ marginBottom: "5px" }}>
-              <BlockWrapper style={{ marginBottom: "20px" }}>
-                <CTA>BUY</CTA>
-                <CenterContainer>
-                  <a style={{ color: "white", textDecoration: "none", marginBottom: "5px" }} href="https://square.link/u/DNxAPasl" target="_blank">Dystopia Pop, Vol. 1 On Vinyl</a>
-                </CenterContainer>
-                <CenterContainer>
-
-                  <a style={{ color: "white" }} href="https://square.link/u/DNxAPasl" target="_blank">
-                    <AlbumArt style={{ borderRadius: "45px" }} src="/images/original.png" />
-                  </a>
-                </CenterContainer>
-              </BlockWrapper>
-            </BlockWrapper>
             <BlockWrapper> <CenterContainer>
-              <a href="https://open.spotify.com/artist/6pW8KV09KcQOrT2CigJCCU" target="_blank" >
-                <AlbumArt src="/images/dystopiaPop.png" />
-              </a>
+              <a href="https://open.spotify.com/artist/6pW8KV09KcQOrT2CigJCCU" target="_blank" ></a>
             </CenterContainer>
             </BlockWrapper>
           </>}

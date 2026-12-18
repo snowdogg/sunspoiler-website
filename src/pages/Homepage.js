@@ -303,7 +303,7 @@ function Homepage() {
         : ""}
 
       <BlockWrapper>
-        {windowWidth > 768 && <div style={{ textAlign: "center", padding: "15px 15px 0", color: "#fff" }}>next show Monday Nov 23 at Harvard and Stone</div>}
+        {windowWidth > 768 && <div style={{ textAlign: "center", padding: "15px 15px 0", color: "#fff" }}>new single 'paul atreides' out now</div>}
         {windowWidth > 768 && <div style={{ textAlign: "center", padding: "5px 15px 0" }}><a style={{ color: "#fff" }} href="https://shop.sunspoiler.com" target="_blank" rel="noreferrer">shop merch</a></div>}
         {windowWidth > 768 ?
         <>

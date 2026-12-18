@@ -270,7 +270,7 @@ function Homepage() {
               <ProfilePic src="/images/reek.webp"></ProfilePic>
 
             </CenterContainer>
-            <div style={{ textAlign: "center", padding: "15px 15px 0", color: "#fff" }}>next show Monday Nov 23 at Harvard and Stone</div>
+            <div style={{ textAlign: "center", padding: "15px 15px 0", color: "#fff" }}>new single 'paul atreides' out now</div>
             <div style={{ textAlign: "center", padding: "5px 15px 0" }}><a style={{ color: "#fff" }} href="https://shop.sunspoiler.com" target="_blank" rel="noreferrer">shop merch</a></div>
             <CTA>LISTEN</CTA>
 
